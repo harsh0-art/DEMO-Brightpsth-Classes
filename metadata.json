@@ -1,0 +1,8 @@
+{
+  "name": "BrightPath Classes",
+  "description": "Result-focused coaching for Classes 8 to 12 in Surat. Expert tuition for Science, Commerce, JEE/NEET, and Board exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
